@@ -1,0 +1,47 @@
+{
+  "title": "Trauma and Injury",
+  "trigger_symptoms": [
+    "injury",
+    "bleeding",
+    "fracture",
+    "wound",
+    "burn",
+    "fall",
+    "cut",
+    "bruise",
+    "sprain",
+    "broken bone",
+    "animal bite",
+    "snake bite"
+  ],
+  "red_flags": [
+    "uncontrolled bleeding",
+    "suspected spinal injury",
+    "severe burns",
+    "open fracture",
+    "deep wound",
+    "snake bite",
+    "dog bite to face/neck",
+    "crush injury"
+  ],
+  "same_day": [
+    "wounds needing stitches",
+    "moderate burns",
+    "suspected fracture",
+    "animal bite",
+    "puncture wound",
+    "infected wound"
+  ],
+  "home_care": [
+    "clean wound with water",
+    "apply pressure to stop bleeding",
+    "elevate injured area",
+    "cold compress for swelling",
+    "keep wound clean and dry"
+  ],
+  "monitoring": [
+    "signs of infection (redness, heat, pus)",
+    "swelling",
+    "fever"
+  ]
+}

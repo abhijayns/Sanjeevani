@@ -1,0 +1,35 @@
+{
+  "title": "Poisoning and Exposure",
+  "trigger_symptoms": [
+    "poisoning",
+    "ingestion",
+    "chemical exposure",
+    "swallowed chemical",
+    "pesticide exposure",
+    "food poisoning",
+    "mushroom ingestion",
+    "medication overdose"
+  ],
+  "red_flags": [
+    "ingestion of any poison/chemical/pesticide",
+    "medication overdose",
+    "loss of consciousness after ingestion",
+    "difficulty breathing after exposure",
+    "chemical burns in mouth/throat"
+  ],
+  "same_day": [
+    "mild food poisoning symptoms",
+    "skin exposure to chemicals",
+    "mild allergic reaction to substance"
+  ],
+  "home_care": [
+    "do NOT induce vomiting unless directed by medical professional",
+    "save container/label of ingested substance",
+    "rinse skin/eyes with clean water if exposed"
+  ],
+  "monitoring": [
+    "breathing difficulties",
+    "changes in consciousness",
+    "vomiting frequency"
+  ]
+}

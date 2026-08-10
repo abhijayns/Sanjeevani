@@ -1,0 +1,39 @@
+{
+  "title": "Neurological Symptoms",
+  "trigger_symptoms": [
+    "headache",
+    "dizziness",
+    "seizure",
+    "confusion",
+    "numbness",
+    "tingling",
+    "fainting",
+    "vision changes",
+    "memory loss"
+  ],
+  "red_flags": [
+    "seizure",
+    "loss of consciousness",
+    "sudden severe headache",
+    "sudden weakness on one side",
+    "difficulty speaking suddenly",
+    "head injury with confusion"
+  ],
+  "same_day": [
+    "persistent headache more than 3 days",
+    "recurring dizziness",
+    "numbness not resolving",
+    "vision changes"
+  ],
+  "home_care": [
+    "rest in quiet dark room",
+    "stay hydrated",
+    "avoid screens",
+    "monitor for worsening"
+  ],
+  "monitoring": [
+    "level of consciousness",
+    "changes in vision",
+    "balance issues"
+  ]
+}

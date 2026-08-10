@@ -1,0 +1,38 @@
+{
+  "title": "Respiratory Symptoms",
+  "trigger_symptoms": [
+    "difficulty breathing",
+    "cough",
+    "wheezing",
+    "chest tightness",
+    "shortness of breath",
+    "sore throat",
+    "runny nose",
+    "congestion"
+  ],
+  "red_flags": [
+    "difficulty breathing",
+    "blue lips or fingernails",
+    "inability to speak full sentences",
+    "choking",
+    "chest pain with breathing"
+  ],
+  "same_day": [
+    "persistent cough more than 1 week",
+    "coughing blood",
+    "wheezing not improving",
+    "high fever with cough"
+  ],
+  "home_care": [
+    "drink warm fluids",
+    "steam inhalation",
+    "rest",
+    "elevate head while sleeping",
+    "avoid smoke/dust"
+  ],
+  "monitoring": [
+    "breathing rate",
+    "fever onset",
+    "changes in sputum color"
+  ]
+}

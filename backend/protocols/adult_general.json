@@ -1,0 +1,34 @@
+{
+  "title": "Adult General Symptoms",
+  "trigger_symptoms": [
+    "fever",
+    "fatigue",
+    "body pain",
+    "weakness",
+    "malaise",
+    "chills",
+    "night sweats"
+  ],
+  "red_flags": [
+    "fever above 104°F/40°C",
+    "fever with rash",
+    "fever with stiff neck",
+    "fever in infant under 3 months"
+  ],
+  "same_day": [
+    "fever more than 2 days",
+    "unexplained weight loss",
+    "persistent fatigue"
+  ],
+  "home_care": [
+    "rest",
+    "drink fluids",
+    "monitor temperature",
+    "light diet"
+  ],
+  "monitoring": [
+    "temperature changes",
+    "hydration levels",
+    "worsening weakness"
+  ]
+}

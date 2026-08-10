@@ -1,0 +1,37 @@
+{
+  "title": "Gastrointestinal Symptoms",
+  "trigger_symptoms": [
+    "vomiting",
+    "diarrhea",
+    "abdominal pain",
+    "nausea",
+    "stomach pain",
+    "blood in stool",
+    "constipation",
+    "bloating"
+  ],
+  "red_flags": [
+    "blood in vomit",
+    "blood in stool",
+    "severe abdominal pain",
+    "inability to keep fluids down for 24 hours",
+    "signs of severe dehydration"
+  ],
+  "same_day": [
+    "persistent vomiting more than 24 hours",
+    "diarrhea more than 2 days",
+    "moderate dehydration",
+    "abdominal pain with fever"
+  ],
+  "home_care": [
+    "oral rehydration solution (ORS)",
+    "small frequent sips of water",
+    "BRAT diet",
+    "avoid spicy/oily food"
+  ],
+  "monitoring": [
+    "urine output",
+    "hydration status",
+    "fever"
+  ]
+}

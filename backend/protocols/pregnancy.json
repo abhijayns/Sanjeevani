@@ -1,0 +1,41 @@
+{
+  "title": "Pregnancy-Related Symptoms",
+  "trigger_symptoms": [
+    "pregnancy bleeding",
+    "contractions",
+    "pregnancy swelling",
+    "pregnancy pain",
+    "reduced fetal movement",
+    "pregnancy headache",
+    "pregnancy vomiting",
+    "water breaking"
+  ],
+  "red_flags": [
+    "heavy vaginal bleeding during pregnancy",
+    "severe headache with swelling in pregnancy",
+    "seizure during pregnancy (eclampsia)",
+    "water breaking before 37 weeks",
+    "no fetal movement",
+    "severe abdominal pain during pregnancy"
+  ],
+  "same_day": [
+    "mild vaginal bleeding",
+    "persistent vomiting in pregnancy",
+    "swelling of face/hands",
+    "reduced fetal movement",
+    "painful urination during pregnancy",
+    "contractions before due date"
+  ],
+  "home_care": [
+    "rest on left side",
+    "drink fluids",
+    "count fetal movements daily",
+    "avoid heavy lifting",
+    "eat small frequent meals"
+  ],
+  "monitoring": [
+    "fetal movements",
+    "bleeding or spotting",
+    "contractions frequency"
+  ]
+}
